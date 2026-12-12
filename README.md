@@ -1,5 +1,9 @@
 # Emberdeck — Descend the Ashen Spire
 
+[![make.fun · best-roguelike-deckbuilder-game-20261212-1600](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
+[![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/lucky25muse/best-roguelike-deckbuilder-game-20261212-1600/rank.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600/leaderboard)
+[![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/lucky25muse/best-roguelike-deckbuilder-game-20261212-1600/reward.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
+
 A complete, original roguelike deckbuilder that runs offline in a desktop browser from its own
 static files (no build step, no network, no library). Draw a hand, spend energy, read each enemy's
 telegraphed intent, and fight your way up a branching map of the Ashen Spire to its final warden.
